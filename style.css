@@ -1,12 +1,47 @@
-* main{
-    width: 90px;
-    max-width: 200px;
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+
+main{
+    width: 90%;
+    max-width: 1100px;
     margin: auto;
     padding: 20px;
 }
 
+
+.contenido-principal{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+
 .imagen-principal img{
-    width: 100px;
-    border-radius: 20px;
-    box-shadow: 0px 4px 10px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.texto-principal{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+.texto-principal h2{
+    margin-top: 20px;
+}
+
+
+.frases h2{
+    text-align: center;
+    margin-bottom: 25px;
 }
